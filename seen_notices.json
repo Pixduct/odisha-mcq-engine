@@ -3778,5 +3778,11 @@
     "title": "सीएसआईआर, भारत-एनएएस, बेलारूस अनुसंधान, विकास और नवाचार परियोजनाओं के लिए कॉल-2027 [अंतिम तिथि: 7th फरवरी 2027]",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-11-27T21:51:02.488161"
+  },
+  "4bb4aabe947e433110b461df07c513faf2add2286c9c3f6b9c947dcdbee87b9c": {
+    "portal": "CTET",
+    "title": "View Examination City for CTET Dec 2026",
+    "status": "FAILED_INTEGRITY_REJECTED_LACKING_OFFICIAL_EXAM_KEYWORDS",
+    "processed_at": "2026-11-28T14:25:11.010605"
   }
 }

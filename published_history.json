@@ -1294,5 +1294,21 @@
     "correct_option_index": 0,
     "explanation": "Right because Enactive stage relies on concrete physical action and object manipulation. Trap option Iconic representation uses visual pictures/diagrams, not direct physical handling of objects.",
     "hook": "Master Bruner's modes of representation for OTET/OSSTET!"
+  },
+  {
+    "date": "2026-11-28",
+    "exam": "OSSSC RI / AMIN",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "odisha_land_revenue_terminology_hal_plot",
+    "question": "In the land records and revenue administration of Odisha, what does the term 'Hal Plot' specifically represent during settlement operations?",
+    "options": [
+      "The newly revised and current settlement plot number",
+      "The older settlement plot number from the previous survey",
+      "An unmeasured wasteland designated for community grazing",
+      "A temporary plot assigned exclusively for government infrastructure"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Hal Plot refers to the current/new settlement plot number, whereas Sabik denotes the older plot. Candidates often confuse Sabik with the new records.",
+    "hook": "Master land records terminology for the Revenue Inspector exam!"
   }
 ]

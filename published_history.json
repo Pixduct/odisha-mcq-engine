@@ -1310,5 +1310,21 @@
     "correct_option_index": 0,
     "explanation": "Hal Plot refers to the current/new settlement plot number, whereas Sabik denotes the older plot. Candidates often confuse Sabik with the new records.",
     "hook": "Master land records terminology for the Revenue Inspector exam!"
+  },
+  {
+    "date": "2026-11-29",
+    "exam": "Railway RRB NTPC",
+    "content_stage": "EXAM_PREPARATION",
+    "topic": "physics_sound_wave_refraction_frequency",
+    "question": "When a sound wave travels from air into water, which of the following properties of the wave remains UNCHANGED?",
+    "options": [
+      "Speed",
+      "Wavelength",
+      "Frequency",
+      "Intensity"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Frequency depends only on the sound source, so it stays unchanged. Trap option Wavelength is wrong because wavelength increases along with speed (v=fλ) when sound enters water.",
+    "hook": "Master this classic RRB NTPC Physics trap on wave properties!"
   }
 ]

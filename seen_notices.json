@@ -3784,5 +3784,23 @@
     "title": "View Examination City for CTET Dec 2026",
     "status": "FAILED_INTEGRITY_REJECTED_LACKING_OFFICIAL_EXAM_KEYWORDS",
     "processed_at": "2026-11-28T14:25:11.010605"
+  },
+  "9f16038b50eeabf63c0484b1b6f3cfdf929d90244ee88e9e59036c5a2d673823": {
+    "portal": "SSC",
+    "title": "Notice Boards | Staff Selection Commission | GoI",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-11-29T14:21:43.229502"
+  },
+  "40bda72ee69de9b0cb9313d52309f486b0652b6be889deb069c009b785683703": {
+    "portal": "UPSC",
+    "title": "Previous Year Question Papers - UPSC",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-11-29T14:22:27.458066"
+  },
+  "4d72ffe61b6e19b03c633620aa9218ecc0eba470f4259a1347627a22ba655af0": {
+    "portal": "Odisha Prisons",
+    "title": "Odisha Tourism: Odisha at a Glance - History, Culture & Facts",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-11-29T14:24:35.402150"
   }
 }

@@ -1326,5 +1326,21 @@
     "correct_option_index": 2,
     "explanation": "Frequency depends only on the sound source, so it stays unchanged. Trap option Wavelength is wrong because wavelength increases along with speed (v=fλ) when sound enters water.",
     "hook": "Master this classic RRB NTPC Physics trap on wave properties!"
+  },
+  {
+    "date": "2026-11-30",
+    "exam": "SSC CGL",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "quantitative_aptitude_boats_and_streams",
+    "question": "A man can row downstream at 22 km/h and upstream at 14 km/h. What is the speed of the stream?",
+    "options": [
+      "3 km/h",
+      "4 km/h",
+      "8 km/h",
+      "18 km/h"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Speed of stream = (Downstream - Upstream) / 2 = (22 - 14)/2 = 4 km/h. Trap option 8 km/h is incorrectly calculated as the difference without halving, or 18 km/h is the speed in still water.",
+    "hook": "Master boat and stream shortcuts for SSC CGL!"
   }
 ]

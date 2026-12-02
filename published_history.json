@@ -1342,5 +1342,21 @@
     "correct_option_index": 1,
     "explanation": "Speed of stream = (Downstream - Upstream) / 2 = (22 - 14)/2 = 4 km/h. Trap option 8 km/h is incorrectly calculated as the difference without halving, or 18 km/h is the speed in still water.",
     "hook": "Master boat and stream shortcuts for SSC CGL!"
+  },
+  {
+    "date": "2026-12-02",
+    "exam": "Odisha Police SI",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "ipc_section149_vs_section34_unlawful_assembly",
+    "question": "Under the Indian Penal Code (IPC), what is the MINIMUM number of persons required to establish vicarious liability for an offence committed in prosecution of a common object under Section 149?",
+    "options": [
+      "2 persons",
+      "5 persons",
+      "7 persons",
+      "10 persons"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Right because Sec 149 requires an unlawful assembly (defined under Sec 141 as min 5 persons). 2 persons is wrong as it applies to Sec 34 (common intention).",
+    "hook": "Master this classic IPC trap between Common Intention and Common Object!"
   }
 ]

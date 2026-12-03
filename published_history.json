@@ -1358,5 +1358,21 @@
     "correct_option_index": 1,
     "explanation": "Right because Sec 149 requires an unlawful assembly (defined under Sec 141 as min 5 persons). 2 persons is wrong as it applies to Sec 34 (common intention).",
     "hook": "Master this classic IPC trap between Common Intention and Common Object!"
+  },
+  {
+    "date": "2026-12-03",
+    "exam": "OPSC ASO",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "odia_grammar_sandhi_visarga",
+    "question": "In Odia grammar, when a Visarga (:) is followed by a voiceless consonant (Aghosha Byanjana) or a sibilant sound, how does the Visarga generally transform?",
+    "options": [
+      "It changes to a corresponding sibilant (sh, shh, or s)",
+      "It always changes to a 'O'kar",
+      "It remains entirely unchanged without exception",
+      "It disappears completely without affecting adjacent letters"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Right because Visarga transforms into sibilants (Visargya-Sandhi rule). The trap option 'O'kar occurs when followed by soft consonants, not voiceless ones.",
+    "hook": "Master Odia Sandhi rules to ace your ASO language paper!"
   }
 ]

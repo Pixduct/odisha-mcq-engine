@@ -1374,5 +1374,21 @@
     "correct_option_index": 0,
     "explanation": "Right because Visarga transforms into sibilants (Visargya-Sandhi rule). The trap option 'O'kar occurs when followed by soft consonants, not voiceless ones.",
     "hook": "Master Odia Sandhi rules to ace your ASO language paper!"
+  },
+  {
+    "date": "2026-12-04",
+    "exam": "OSSC CGL",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "odisha_history_quit_india_eram_massacre",
+    "question": "In the context of the Quit India Movement in Odisha, which location in Bhadrak district is known as 'Rakta Tirtha' (Blood Pilgrimage) due to the tragic police firing on 28 September 1942?",
+    "options": [
+      "Inchudi",
+      "Eram",
+      "Papadahandi",
+      "Srijang"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Eram is called 'Rakta Tirtha' where 28 people died in the 1942 police firing. Inchudi is wrong as it is famous for the 1930 Salt Satyagraha led by Gopabandhu Choudhury.",
+    "hook": "Do you know which historic village in Odisha is commemorated as 'Rakta Tirtha'?"
   }
 ]

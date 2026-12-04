@@ -3921,5 +3921,30 @@
     "title": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
     "status": "FAILED_INTEGRITY_REJECTED_LACKING_OFFICIAL_EXAM_KEYWORDS",
     "processed_at": "2026-12-03T15:33:10.178648"
+  },
+  "dde3dea4ae5ed48f52cc6100c0567031c7e6f1d9ab29b51cb1e528dd57b73789": {
+    "portal": "SSB Odisha",
+    "title": "Correction in Particulars of the Online Application Form for Recruitment to the Posts of Lab Assistant -cum-Store keeper (Advertisement No. 04/2026 dated 03.10.2026 New",
+    "status": "FAILED_INTEGRITY_REJECTED_EXPIRED_ACTION_DATE_IN_AI_OUTPUT",
+    "processed_at": "2026-12-04T06:01:43.724567"
+  },
+  "4bb8474e3352bc44ccbfa7d46db10e35b72fc3e7174494f65bc7e9aaf406b0ce": {
+    "portal": "OHPC",
+    "title": "Size:\r\n                                                                            424.31 KB,\r\n                                                                            Format:\r\n                                                                            PDF,\r\n                                                                            Language:\r\n                                                                            English",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-04T06:04:28.660510"
+  },
+  "1fb15160d440cc4a635684d07b4087148a7f924257f07f4ad700a965fd4928a7": {
+    "portal": "ISRO",
+    "title": "Advt No.ISRO:ICRB:02(EMC-CEPO):2026 dated 28.07.2026 - Results of the interviews for\r\n                                    CEPO posts Read More",
+    "article_id": "d23f56b7-78fd-45db-86a0-eadda4bbe989",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-04T06:09:21.683893"
+  },
+  "ceb7943afd5e940d3e6e9c84411ecb3226bab4ef192438f96a5922bac4cbcb73": {
+    "portal": "ASRB",
+    "title": "ASRB - Agricultural Scientists Recruitment Board",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-04T06:12:59.337844"
   }
 }

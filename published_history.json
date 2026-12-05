@@ -1390,5 +1390,21 @@
     "correct_option_index": 1,
     "explanation": "Eram is called 'Rakta Tirtha' where 28 people died in the 1942 police firing. Inchudi is wrong as it is famous for the 1930 Salt Satyagraha led by Gopabandhu Choudhury.",
     "hook": "Do you know which historic village in Odisha is commemorated as 'Rakta Tirtha'?"
+  },
+  {
+    "date": "2026-12-05",
+    "exam": "IBPS PO & Clerk",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "banking_awareness_ni_act_section138_cheque_bounce",
+    "question": "Under Section 138 of the Negotiable Instruments Act, 1881, what is the maximum imprisonment term that can be imposed for dishonour of a cheque due to insufficient funds?",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "5 years"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Right because Sec 138 NI Act mandates max 2 years imprisonment. Trap of 1 year is wrong as it was the pre-2002 limit before being increased to 2 years.",
+    "hook": "Master Section 138 rules of the Negotiable Instruments Act!"
   }
 ]

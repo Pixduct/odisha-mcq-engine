@@ -4004,5 +4004,36 @@
     "title": "तकिए के कवर के साथ सिंगल बेडशीट और बाथ टॉवल के लिए टेंडर [अंतिम तिथि: 24/12/2026]",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-05T14:35:45.877241"
+  },
+  "49a440842965428d5655027838a1f43380461464ac6eff8fbb477f7b95c146cd": {
+    "portal": "OSSSC",
+    "title": "Notification No. IIE-111/2026-3744/OSSSC dated - 05.12.2026----- Re-exercise of options for choice of Districts for the post of Nursing Officer-2026",
+    "article_id": "d316179e-bd1b-4581-a885-02668941e173",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-05T20:56:53.764326"
+  },
+  "ef4b63be4a3c7f1a02de4e135455707155cdeb14e4590d4ba1aa0d6a0a99ae4f": {
+    "portal": "IBPS",
+    "title": "Recruitment of Various Posts - ibpsreg.ibps.in",
+    "status": "FAILED_INTEGRITY_REJECTED_INSUFFICIENT_YIELD_SCORE (0/100 < 80 -> DROPPED: Lacks active recruitment cycle year)",
+    "processed_at": "2026-12-05T20:59:29.407965"
+  },
+  "fbfac1340cafe98fb84333c3ca7f418aa76fb9b40ed2160440690fa4f6a09cbd": {
+    "portal": "NABARD",
+    "title": "NABARD",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-05T21:01:44.847396"
+  },
+  "f364ac8f89052c4490415a08e19c151a53807948c9c06e2d8f109e6430368a0b": {
+    "portal": "LIC",
+    "title": "LIC NAV ANANDA | Life Insurance Corporation of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-05T21:02:54.657740"
+  },
+  "2c5ad3f2b7f9983dea5cc9634ba339ca80fda2c808e210b4d0218ee87d4843a6": {
+    "portal": "ESIC",
+    "title": "Employees' State Insurance Corporation, Ministry of Labour …",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-05T21:06:44.729925"
   }
 }

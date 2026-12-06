@@ -1406,5 +1406,21 @@
     "correct_option_index": 1,
     "explanation": "Right because Sec 138 NI Act mandates max 2 years imprisonment. Trap of 1 year is wrong as it was the pre-2002 limit before being increased to 2 years.",
     "hook": "Master Section 138 rules of the Negotiable Instruments Act!"
+  },
+  {
+    "date": "2026-12-06",
+    "exam": "SSC CGL",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "quantitative_aptitude_compound_interest_difference",
+    "question": "If the difference between the compound interest (compounded annually) and simple interest on a certain sum of money at 5% per annum for 2 years is Rs. 25, what is the principal amount?",
+    "options": [
+      "Rs. 5,000",
+      "Rs. 10,000",
+      "Rs. 25,000",
+      "Rs. 2,500"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Right because for 2 years, Diff = P(R/100)^2 -> 25 = P(5/100)^2 -> P = 25 * 400 = 10,000. Trap option Rs. 2,500 arises from calculating P = (Diff * 100) / R instead of using the square factor.",
+    "hook": "Master the 2-year CI-SI difference formula to solve this high-yield SSC CGL arithmetic trap in seconds!"
   }
 ]

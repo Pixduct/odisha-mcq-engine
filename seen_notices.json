@@ -4035,5 +4035,23 @@
     "title": "Employees' State Insurance Corporation, Ministry of Labour …",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-05T21:06:44.729925"
+  },
+  "7b0cf2a0b1a65b9e898d1790605bd7cd392e0b04c464363101a7a31933c43cee": {
+    "portal": "DRDO",
+    "title": "Defence Research and Development Organisation - DRDO",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-06T14:34:28.076984"
+  },
+  "309b6aa56e505fa2c9d3510d5f02096c52dc4fa46d9a0fbc19b549acf03f52bf": {
+    "portal": "CTET",
+    "title": "Press release: Do’s and Don’ts for candidates for CTET Dec., 2026",
+    "status": "FAILED_INTEGRITY_REJECTED_LACKING_OFFICIAL_EXAM_KEYWORDS",
+    "processed_at": "2026-12-06T14:36:50.840735"
+  },
+  "9138d1bf0fead9488ec050b1a7b95f331aca1037268f85f4511a6eb5a4e0ad21": {
+    "portal": "CSIR",
+    "title": "जूट बैग, कॉफी मग, नोट पैड, कॉफी शेकर, बड़े आकार का तौलिया, हैंड टॉवल, हैंड वॉश के लिए टेंडर [अंतिम तिथि: 22/12/2026]",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-06T14:39:00.511665"
   }
 }

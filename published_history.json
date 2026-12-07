@@ -1422,5 +1422,21 @@
     "correct_option_index": 1,
     "explanation": "Right because for 2 years, Diff = P(R/100)^2 -> 25 = P(5/100)^2 -> P = 25 * 400 = 10,000. Trap option Rs. 2,500 arises from calculating P = (Diff * 100) / R instead of using the square factor.",
     "hook": "Master the 2-year CI-SI difference formula to solve this high-yield SSC CGL arithmetic trap in seconds!"
+  },
+  {
+    "date": "2026-12-07",
+    "exam": "OSSSC Nursing Officer",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "pharmacology_heparin_antidote_protamine_sulfate",
+    "question": "A patient receiving a continuous IV Heparin infusion develops active bleeding with a critically prolonged aPTT. Which medication should the Nursing Officer prepare as the specific antidote for Heparin reversal?",
+    "options": [
+      "Protamine sulfate",
+      "Vitamin K1 (Phytonadione)",
+      "Calcium gluconate",
+      "Aminocaproic acid"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Right because Protamine sulfate neutralizes Heparin by forming an inactive complex. Vitamin K is wrong as it is the specific antidote for Warfarin toxicity.",
+    "hook": "Master essential drug antidotes for nursing exams!"
   }
 ]

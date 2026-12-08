@@ -1438,5 +1438,21 @@
     "correct_option_index": 0,
     "explanation": "Right because Protamine sulfate neutralizes Heparin by forming an inactive complex. Vitamin K is wrong as it is the specific antidote for Warfarin toxicity.",
     "hook": "Master essential drug antidotes for nursing exams!"
+  },
+  {
+    "date": "2026-12-08",
+    "exam": "OPSC ASO",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "indian_polity_writs_habeas_corpus_vs_quo_warranto",
+    "question": "Which writ is issued by a higher court to secure the release of a person who has been detained unlawfully, effectively meaning 'to have the body of'?",
+    "options": [
+      "Mandamus",
+      "Habeas Corpus",
+      "Quo-Warranto",
+      "Certiorari"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Right because Habeas Corpus protects personal liberty against illegal detention. Mandamus is a command to perform a public duty, not for release from custody.",
+    "hook": "Master the constitutional writs for OPSC ASO Indian Polity!"
   }
 ]

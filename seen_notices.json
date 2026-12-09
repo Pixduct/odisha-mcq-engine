@@ -4102,5 +4102,30 @@
     "title": "Employees' State Insurance Corporation",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-08T23:53:58.132830"
+  },
+  "36b4ae25dbc5fde212e0630da463f957be75f09f79d8b93e27848459c0dc2eb7": {
+    "portal": "UPSC",
+    "title": "Union Public Service Commission (UPSC)",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-09T19:02:46.154401"
+  },
+  "06354a423f5d64040b56d2189f3c118154b653c9ceff8effa260b65f30685816": {
+    "portal": "NTA",
+    "title": "National Testing Agency - Candidate home",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-09T19:03:11.855046"
+  },
+  "d7da030ecb003ffe3a0099c9dc1214e6b0ac7a731841ae2e71f69806fad39a80": {
+    "portal": "OHPC",
+    "title": "Size:\r\n                                                                            297.88 KB,\r\n                                                                            Format:\r\n                                                                            PDF,\r\n                                                                            Language:\r\n                                                                            English",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-09T19:03:56.049695"
+  },
+  "9e0dfc1e706e6629098e4e0e9056d7a62a2e52e4101adb4a7d430603aebe5598": {
+    "portal": "CTET",
+    "title": "Admit Card: CTET Dec-2026 (link2)",
+    "article_id": "69189f84-885a-4777-8459-34c47ede6eed",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-09T19:08:54.237665"
   }
 }

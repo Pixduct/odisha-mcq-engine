@@ -1470,5 +1470,21 @@
     "correct_option_index": 1,
     "explanation": "Right because Scaffolding is the temporary support mechanism used during instruction. ZPD is the distance/gap between actual and potential capability, not the support technique.",
     "hook": "Master Vygotsky's key concepts for OTET/OSSTET!"
+  },
+  {
+    "date": "2026-12-10",
+    "exam": "OSSSC RI / AMIN",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "odisha_land_measurement_units_guntha_acre",
+    "question": "In the standard land revenue and survey measurement system of Odisha, how many 'Guntha' are equal to 1 'Acre'?",
+    "options": [
+      "10 Guntha",
+      "25 Guntha",
+      "40 Guntha",
+      "100 Guntha"
+    ],
+    "correct_option_index": 2,
+    "explanation": "1 Acre equals 40 Guntha (1 Guntha = 2.5 Decimals). Option A (10 Guntha) is wrong because 10 Guntha equals 1 Mana (25 Decimals).",
+    "hook": "Master essential land measurement units for OSSSC RI / AMIN!"
   }
 ]

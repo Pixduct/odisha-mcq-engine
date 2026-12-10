@@ -4127,5 +4127,11 @@
     "article_id": "69189f84-885a-4777-8459-34c47ede6eed",
     "status": "PUBLISHED",
     "processed_at": "2026-12-09T19:08:54.237665"
+  },
+  "e948d375a0fab0c3891b61f5555b1287f61c0aa6ec67a3f7f33659446284c59b": {
+    "portal": "EMRS",
+    "title": "EMRS, Government Of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-10T03:51:40.074238"
   }
 }

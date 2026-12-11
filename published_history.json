@@ -1486,5 +1486,21 @@
     "correct_option_index": 2,
     "explanation": "1 Acre equals 40 Guntha (1 Guntha = 2.5 Decimals). Option A (10 Guntha) is wrong because 10 Guntha equals 1 Mana (25 Decimals).",
     "hook": "Master essential land measurement units for OSSSC RI / AMIN!"
+  },
+  {
+    "date": "2026-12-11",
+    "exam": "Railway RRB NTPC",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "indian_railways_history_first_electric_train",
+    "question": "India's first electric passenger train was flagged off on 3rd February 1925. Between which two stations did it operate?",
+    "options": [
+      "Bombay VT and Kurla",
+      "Bombay VT and Thane",
+      "Bombay VT and Pune",
+      "Howrah and Hooghly"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Right: First electric train ran from Bombay VT to Kurla in 1925. Trap: Bombay VT to Thane was the 1st steam passenger train route in 1853.",
+    "hook": "Do you know the origin of India's electric rail history?"
   }
 ]

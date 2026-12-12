@@ -1502,5 +1502,21 @@
     "correct_option_index": 0,
     "explanation": "Right: First electric train ran from Bombay VT to Kurla in 1925. Trap: Bombay VT to Thane was the 1st steam passenger train route in 1853.",
     "hook": "Do you know the origin of India's electric rail history?"
+  },
+  {
+    "date": "2026-12-12",
+    "exam": "BSE Odisha OTET / OSSTET",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "kohlberg_moral_development_stages",
+    "question": "A 7-year-old student refrains from breaking classroom rules solely to avoid being scolded or punished by the teacher. According to Lawrence Kohlberg, at which stage of moral development is the student operating?",
+    "options": [
+      "Stage 1: Punishment and Obedience Orientation",
+      "Stage 2: Instrumental Relativist Orientation",
+      "Stage 3: Good Boy - Nice Girl Orientation",
+      "Stage 4: Law and Order Maintaining Orientation"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Right because Stage 1 focuses on obeying rules to avoid physical punishment. Stage 3 is wrong because it centers on gaining social approval and pleasing others rather than avoiding punishment.",
+    "hook": "Master Kohlberg's Stages of Moral Development for OTET/OSSTET!"
   }
 ]

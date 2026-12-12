@@ -4204,5 +4204,48 @@
     "title": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम",
     "status": "FAILED_INTEGRITY_REJECTED_LACKING_OFFICIAL_EXAM_KEYWORDS",
     "processed_at": "2026-12-12T06:22:57.403152"
+  },
+  "d4af3b4b974fcc324847359e616b08bd6a083a2f2ad592ff287613ccca684771": {
+    "portal": "OSSSC",
+    "title": "Notification No. IIE-111/2026-3796/OSSSC dated - 11.12.2026----- Publication of Provisional Additional List of candidates for Document Verification for the post of Nursing Officer-2026.",
+    "article_id": "8588a6e5-b3e4-4328-9a88-72f36bba47aa",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-12T20:48:12.771901"
+  },
+  "aaedd9614bbcbe4d42102ba9bed79891d2ca572cf086abd704ee06780891a0a0": {
+    "portal": "UPSC",
+    "title": "Vacancies in UPSC",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-12T20:50:29.248246"
+  },
+  "2c83ba151a61f82c8395a7d3c9a0f51a16e63525e65cfd6a93df336bb4c38f62": {
+    "portal": "NTA",
+    "title": "National Testing Agency - Exams - nta.gov.in",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-12T20:50:41.401987"
+  },
+  "487bab70c1bcb9a8d898753fddd30954527abf4047bf4b6b949a1b91910e1afa": {
+    "portal": "AIIMS",
+    "title": "AIIMS Bhubaneswar",
+    "status": "FAILED_INTEGRITY_REJECTED_INSUFFICIENT_YIELD_SCORE (0/100 < 80 -> DROPPED: Lacks active recruitment cycle year)",
+    "processed_at": "2026-12-12T20:56:13.941666"
+  },
+  "250899991b95463592cba304c2b96b9418979e030e4c79455112511e8a7799ba": {
+    "portal": "India Post",
+    "title": "Home | National Portal of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-12T20:56:30.950572"
+  },
+  "8722f942d8242c8afef8791dafdda3ab1b0977dc54958fb8a91b4905ebf9827f": {
+    "portal": "Indian Army",
+    "title": "Home | National Portal of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-12T20:57:17.861136"
+  },
+  "0743076b5f55e78c5e75e85fa465e90b548d490dd512a909e376d43998b34aa4": {
+    "portal": "Indian Air Force",
+    "title": "Home | National Portal of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-12T20:57:57.472833"
   }
 }

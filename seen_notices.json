@@ -4178,5 +4178,31 @@
     "article_id": "f02de547-54c8-4eeb-befe-6ad4aaab0e3d",
     "status": "PUBLISHED",
     "processed_at": "2026-12-11T22:06:43.788665"
+  },
+  "b153a8e4e5c81522baa8bcd2447895b7334bd66071ad0d88ac3fc58329f5affb": {
+    "portal": "OSSSC",
+    "title": "Notification No. IIE-125/2026-3806/OSSSC dated - 11.12.2026----- Conduct of Practical Skill Test in Basic Computer Skills for the posts of RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin & SFS under CRE-2025",
+    "article_id": "a2c3e533-337e-4daf-883b-246cc2096a94",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-12T06:11:35.530420"
+  },
+  "9ff96ed337ba9d5e25a470545caefbbd6b6a813a7f7dc970db34a78c4f4a8c9f": {
+    "portal": "SEBI",
+    "title": "Securities and Exchange Board of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-12T06:16:50.650727"
+  },
+  "4e06035e7efe6d7c6175490af4444801699eb005f63472a193b344cf9641cfda": {
+    "portal": "CTET",
+    "title": "Admit Card: CTET Dec-2026 (link1)",
+    "article_id": "8890b1e0-ca76-432a-8439-e326790e82de",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-12T06:20:36.862695"
+  },
+  "6f4751b61081ad1b699afe1eb6be0c248914ceb4dbb01936f9a2d08d1c97c3d1": {
+    "portal": "CSIR",
+    "title": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम",
+    "status": "FAILED_INTEGRITY_REJECTED_LACKING_OFFICIAL_EXAM_KEYWORDS",
+    "processed_at": "2026-12-12T06:22:57.403152"
   }
 }

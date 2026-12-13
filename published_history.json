@@ -1518,5 +1518,21 @@
     "correct_option_index": 0,
     "explanation": "Right because Stage 1 focuses on obeying rules to avoid physical punishment. Stage 3 is wrong because it centers on gaining social approval and pleasing others rather than avoiding punishment.",
     "hook": "Master Kohlberg's Stages of Moral Development for OTET/OSSTET!"
+  },
+  {
+    "date": "2026-12-13",
+    "exam": "Odisha Police SI",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "ipc_section100_private_defence_body",
+    "question": "Under Section 100 of the Indian Penal Code (IPC), the right of private defence of the body extends to voluntarily causing death in which of the following situations?",
+    "options": [
+      "An assault with the intention of committing rape",
+      "Theft of valuable property from a dwelling house",
+      "Simple hurt caused during a sudden verbal quarrel",
+      "Wrongful restraint without any danger to life or liberty"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Right: Sec 100 IPC permits causing death for defence of body against rape. Trap: Theft of property falls under Sec 103 IPC (defence of property), not Sec 100.",
+    "hook": "Master core IPC provisions essential for Odisha Police SI!"
   }
 ]

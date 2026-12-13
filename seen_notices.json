@@ -4247,5 +4247,29 @@
     "title": "Home | National Portal of India",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-12T20:57:57.472833"
+  },
+  "112213e02bebb537a47bcdb0d57924a3c13bb8ea1a0c5bed7a9bdded836c8ff7": {
+    "portal": "UPSC",
+    "title": "Union Public Service Commission (UPSC)",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-13T04:59:55.061117"
+  },
+  "8e78645fbc30b33df68f8da5d53ff73f414291afc758e5c617512b09d54e0408": {
+    "portal": "IBPS",
+    "title": "careers – ibps",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-13T05:00:29.174043"
+  },
+  "5598702047799205f02ed95ee909a5dd2d7ae38ee55d5e4426ec3d5fadcfffa5": {
+    "portal": "SCERT Odisha",
+    "title": "Home | State Council of Educational Research and Training (SCERT ...",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-13T05:03:41.106741"
+  },
+  "738db64c5b0cb5fa5e3165aba933b0ac09b58b9ce4e878aeb90e3ce2d6f8d47b": {
+    "portal": "Odisha Prisons",
+    "title": ".:BHULEKH || ODISHA:.",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-13T05:05:16.069700"
   }
 }

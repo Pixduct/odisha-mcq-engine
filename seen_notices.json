@@ -4271,5 +4271,23 @@
     "title": ".:BHULEKH || ODISHA:.",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-13T05:05:16.069700"
+  },
+  "e173b86d272d491ee01da7e556867c94f03613cf9aa7bc2556b0fad110ece00a": {
+    "portal": "SSC",
+    "title": "Home | Staff Selection Commission | GoI",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-13T20:00:54.318617"
+  },
+  "77c2959a25622d11c4d91a91daef4878117a7f5e1c73d41eda8f0b5ea0b516f5": {
+    "portal": "ESIC",
+    "title": "Please select your identity provider.",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-13T20:06:08.333561"
+  },
+  "6326967e364562da14e9867ab2ed92c5d5600cb4415d04c66214ddbceb8d82f5": {
+    "portal": "AAI",
+    "title": "AIRPORTS AUTHORITY OF INDIA | (A Miniratna - Category -1 Public …",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-13T20:06:33.621858"
   }
 }

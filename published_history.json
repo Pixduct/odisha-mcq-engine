@@ -1534,5 +1534,21 @@
     "correct_option_index": 0,
     "explanation": "Right: Sec 100 IPC permits causing death for defence of body against rape. Trap: Theft of property falls under Sec 103 IPC (defence of property), not Sec 100.",
     "hook": "Master core IPC provisions essential for Odisha Police SI!"
+  },
+  {
+    "date": "2026-12-14",
+    "exam": "Railway RRB NTPC",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "biology_blood_groups_universal_donor",
+    "question": "In human blood transfusion, which specific blood group is considered the true 'Universal Red Blood Cell Donor' because its cells lack A, B, and Rh antigens?",
+    "options": [
+      "O Negative (O-)",
+      "O Positive (O+)",
+      "AB Positive (AB+)",
+      "AB Negative (AB-)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "O- is the true donor as it lacks A, B, and Rh antigens. O+ is wrong because it carries the Rh antigen, triggering immune rejection in Rh-negative recipients.",
+    "hook": "Avoid this classic blood group pitfall in RRB NTPC Biology!"
   }
 ]

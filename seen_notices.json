@@ -4289,5 +4289,23 @@
     "title": "AIRPORTS AUTHORITY OF INDIA | (A Miniratna - Category -1 Public …",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-13T20:06:33.621858"
+  },
+  "adf21451277945e65b7035f8a3e63110014bc18c7f70709a834518d24368f09a": {
+    "portal": "SSC",
+    "title": "STAFF SELECTION COMMISSION,Southern Region, Chennai",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-14T04:02:25.817821"
+  },
+  "b63c15ac54f2dad50d7ab2c79a1485882d8160a66932bdb88e8f6bd38b44c01e": {
+    "portal": "RBI",
+    "title": "Home | Official website of Reserve Bank of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-14T04:03:05.816092"
+  },
+  "03688b9eb7e6b459ab1e489f299eff48a5fdabf8d2f3e0afe14abb52e1b0460c": {
+    "portal": "AIIMS",
+    "title": "All India Institute of Medical Sciences - aiimsexams.ac.in",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-14T04:08:43.568267"
   }
 }

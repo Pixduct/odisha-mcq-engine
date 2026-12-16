@@ -4345,5 +4345,29 @@
     "title": "Home | National Portal of India",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-16T01:29:26.397273"
+  },
+  "f942b06a72605b88d8b2e1020f97df307046a694bd28669362bdfea9a4933293": {
+    "portal": "Odisha Police",
+    "title": "Odisha Tourism: Official Website to Plan Your Travel & Holiday",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-16T06:08:49.897467"
+  },
+  "65cc6eaf605c47b703babff5ca02f14af5d0d9ba52744262898c20be6308dc2d": {
+    "portal": "IBPS",
+    "title": "Rural Banks XV – ibps",
+    "status": "FAILED_INTEGRITY_REJECTED_INSUFFICIENT_YIELD_SCORE (0/100 < 80 -> DROPPED: Lacks active recruitment cycle year)",
+    "processed_at": "2026-12-16T06:14:07.338757"
+  },
+  "634a3417637049a9f13dcef8d2d69cba5e9648205bfd23242f8420b3fcb5d1af": {
+    "portal": "Odisha Prisons",
+    "title": "Odisha Tourism: Official Website to Plan Your Travel & Holiday",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-16T06:16:25.701305"
+  },
+  "39dee75cb734e22cff69e5d2186c70b367b4934bdddd0db37c6b48a79ca7e42a": {
+    "portal": "Odisha Fire Service",
+    "title": "Odisha Tourism: Official Website to Plan Your Travel & Holiday",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-16T06:17:03.060922"
   }
 }

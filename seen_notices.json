@@ -4333,5 +4333,17 @@
     "article_id": "2d716cf0-ad15-4b69-8e23-5319044b5fb3",
     "status": "PUBLISHED",
     "processed_at": "2026-12-14T22:58:45.054158"
+  },
+  "91a29ec353920a69d6fec94340d888b09be878cf10bbea834c82660ad55e04a5": {
+    "portal": "OHPC",
+    "title": "Size:\r\n                                                                            219.17 KB,\r\n                                                                            Format:\r\n                                                                            PDF,\r\n                                                                            Language:\r\n                                                                            English",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-16T01:23:18.670490"
+  },
+  "b52e6be9760ad26fdcb59834de396327a3760ec585ae0beb9acb2e585165cc89": {
+    "portal": "India Post",
+    "title": "Home | National Portal of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-16T01:29:26.397273"
   }
 }

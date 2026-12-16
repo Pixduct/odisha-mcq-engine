@@ -1550,5 +1550,21 @@
     "correct_option_index": 0,
     "explanation": "O- is the true donor as it lacks A, B, and Rh antigens. O+ is wrong because it carries the Rh antigen, triggering immune rejection in Rh-negative recipients.",
     "hook": "Avoid this classic blood group pitfall in RRB NTPC Biology!"
+  },
+  {
+    "date": "2026-12-16",
+    "exam": "OSSC CGL",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "odisha_geography_ramsar_sites",
+    "question": "Which of the following wetlands in Odisha was designated as the state's FIRST Ramsar Site (Wetland of International Importance) in 1981?",
+    "options": [
+      "Bhitarkanika Mangroves",
+      "Chilika Lake",
+      "Ansupa Lake",
+      "Satkosia Gorge"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Chilika Lake was designated in 1981 as India's and Odisha's first Ramsar site. Bhitarkanika Mangroves was designated much later in 2002.",
+    "hook": "Test your knowledge of Odisha's ecological landmarks!"
   }
 ]

@@ -4395,5 +4395,24 @@
     "article_id": "b0690dc4-a050-4964-976a-4f0f320ff400",
     "status": "PUBLISHED",
     "processed_at": "2026-12-16T16:15:02.564092"
+  },
+  "4b0f845084979f7505e9f2d84ad51fb71e38d0ba084b4dcc17900eb29834d8d9": {
+    "portal": "SSB Odisha",
+    "title": "Normalization Method adopted for CBT  Examination conducted by State Selection Board",
+    "article_id": "e89ab1ec-a734-4aa9-a2a9-49b8151f93bd",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-16T21:28:04.090282"
+  },
+  "60665487384c451c0fe54e8fa5919dcd786bd6d5d1f1c1b6249d69a366a9e438": {
+    "portal": "IBPS",
+    "title": "Common Recruitment Process (CRP) for Recruitment of Probationary ...",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-16T21:33:07.567125"
+  },
+  "cb0fb66dd879dff0f1b00a57310301eefb53432f5e9783c3ed457ab18700579f": {
+    "portal": "OHPC",
+    "title": "Size:\r\n                                                                            265.76 KB,\r\n                                                                            Format:\r\n                                                                            PDF,\r\n                                                                            Language:\r\n                                                                            English",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-16T21:35:40.819020"
   }
 }

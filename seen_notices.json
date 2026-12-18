@@ -4483,5 +4483,30 @@
     "title": "HP State Council of Educational Research and Training",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-18T11:36:23.871114"
+  },
+  "8a87d4d1b314bcacd1472c2747d13ab9f9fd44c9f19cdacd30724cd92266444d": {
+    "portal": "OPSC",
+    "title": "Odisha Public Service Commission|OPSC",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-18T17:56:43.644440"
+  },
+  "d9c6a21b77b68f379f9ad281cc9d7809e59c1f5f6b02a922bfc6a4aba3f854ec": {
+    "portal": "SSB Odisha",
+    "title": "Recruitment",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-18T18:01:12.792176"
+  },
+  "4540426b4640825b3af5e8e7de2fd65d793aa10716f1e2053405f8fe8d7bd758": {
+    "portal": "UPSC",
+    "title": "Examination Notification: CBI (DSP) LDCE, 2027",
+    "article_id": "6cf6ea75-d38e-429d-87f4-17d0bca03fa1",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-18T18:03:12.128592"
+  },
+  "101c80aef46509aab0e6c84d2ca263403ce7e9adcca48b275552a043e417fa7c": {
+    "portal": "SCERT Odisha",
+    "title": "State Council of Educational Research Uttarakhand",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-18T18:08:42.095975"
   }
 }

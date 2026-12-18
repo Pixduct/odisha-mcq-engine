@@ -4464,5 +4464,24 @@
     "article_id": "5c04ef0c-7772-450f-bc11-038db09de740",
     "status": "PUBLISHED",
     "processed_at": "2026-12-17T18:17:20.600321"
+  },
+  "a24b8540469eb4e912c8a1c8595063c5da76736382614897991b89f8c66a57b4": {
+    "portal": "UPSC",
+    "title": "Provisional Answer Key: Combined Section Officers (Grade-'B') LDCE - 2026 and Combined Stenographers (Grade - 'B' - Grade - 'I') LDCE - 2022, 2023 and 2024",
+    "article_id": "5780a53b-3870-4730-ae61-a4883fcc4c3c",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-18T11:30:18.878317"
+  },
+  "bab7981d5cc208e26ab7f91af3704aa9485d630d754fe4418e133443cdc0b591": {
+    "portal": "OHPC",
+    "title": "Size: 111.61 KB,\r\n                                                                Format: PDF,\r\n                                                                Language: English",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-18T11:33:03.632129"
+  },
+  "a4386af1ca3436945b46906e87d9f9cbff13cf3a67d33c850f92c8750152ab5a": {
+    "portal": "SCERT Odisha",
+    "title": "HP State Council of Educational Research and Training",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-18T11:36:23.871114"
   }
 }

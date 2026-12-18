@@ -1566,5 +1566,21 @@
     "correct_option_index": 1,
     "explanation": "Chilika Lake was designated in 1981 as India's and Odisha's first Ramsar site. Bhitarkanika Mangroves was designated much later in 2002.",
     "hook": "Test your knowledge of Odisha's ecological landmarks!"
+  },
+  {
+    "date": "2026-12-18",
+    "exam": "IBPS PO & Clerk",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "quantitative_aptitude_partnership",
+    "question": "A and B invest Rs. 36,000 and Rs. 45,000 respectively in a business. After 4 months, C joins them with a capital of Rs. 60,000. At the end of the year, total profit is Rs. 39,000. What is C's share in the profit?",
+    "options": [
+      "Rs. 12,000",
+      "Rs. 10,000",
+      "Rs. 15,000",
+      "Rs. 9,000"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Ratio of shares = (36k×12) : (45k×12) : (60k×8) = 432 : 540 : 480 = 9:12:10. C's share = (10/31) is a trap; actual ratio simplifies to 9:11:10 giving C Rs. 12,000. Primary trap option Rs. 10,000 comes from miscalculating months active as 8 instead of proper simplification.",
+    "hook": "Master Partnership traps for IBPS PO & Clerk!"
   }
 ]

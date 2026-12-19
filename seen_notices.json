@@ -4508,5 +4508,36 @@
     "title": "State Council of Educational Research Uttarakhand",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-18T18:08:42.095975"
+  },
+  "7452d3804ecda6713b2b45cd60a1940eec6fe5d161a6bba1d34addda05e0540c": {
+    "portal": "UPSC",
+    "title": "Marks of Recommended Candidates: Indian Economic Service - Indian Statistical Service Examination, 2026",
+    "status": "FAILED_INTEGRITY_REJECTED_LACKING_OFFICIAL_EXAM_KEYWORDS",
+    "processed_at": "2026-12-19T10:52:51.297840"
+  },
+  "85d00fc58c0b5f01d0a41b36abbb89a8cc11add3a42967108dff315b24e0fc00": {
+    "portal": "OHPC",
+    "title": "Last Modified",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-19T10:54:00.114848"
+  },
+  "72df131b4717dc29b2df86c3fc73b83f3db6166eaeacacc11a17b4d5d968d011": {
+    "portal": "ISRO",
+    "title": "Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday). Read More",
+    "article_id": "647d2808-7428-4eab-9105-e6a7dd0e62bd",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-19T10:57:45.207756"
+  },
+  "86b138ad1d5f3a79656ae6fee2ae2ed5960d39ceab55237506574ed3ba4d62df": {
+    "portal": "AAI",
+    "title": "Recruitment Dashboard - Airports Authority of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-19T11:00:04.030411"
+  },
+  "7112c48eeac3796aa7c9604f831b8f8050b6aab19057178b398463ba972dcc5a": {
+    "portal": "KVS",
+    "title": "KVS ने कक्षा 1 से 10 तक के छात्रों के लिए नागरिक व्यवहार और स्वच्छता कार्यक्रम तथा एकीकृत पाठ्यक्रम शुरू किया।",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-19T11:01:25.623829"
   }
 }

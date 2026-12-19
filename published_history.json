@@ -1582,5 +1582,21 @@
     "correct_option_index": 0,
     "explanation": "Ratio of shares = (36k×12) : (45k×12) : (60k×8) = 432 : 540 : 480 = 9:12:10. C's share = (10/31) is a trap; actual ratio simplifies to 9:11:10 giving C Rs. 12,000. Primary trap option Rs. 10,000 comes from miscalculating months active as 8 instead of proper simplification.",
     "hook": "Master Partnership traps for IBPS PO & Clerk!"
+  },
+  {
+    "date": "2026-12-19",
+    "exam": "SSC CGL",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "quantitative_aptitude_partnership",
+    "question": "A starts a business with Rs. 50,000. After 3 months, B joins him with Rs. 75,000. After another 2 months, C joins them with Rs. 1,25,000. At the end of the year, the total profit earned is Rs. 98,000. What is B's share in the profit?",
+    "options": [
+      "Rs. 31,500",
+      "Rs. 28,000",
+      "Rs. 35,000",
+      "Rs. 42,000"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Ratio of capitals: A=(50000×12), B=(75000×9), C=(125000×7) = 60:67.5:87.5 = 24:27:35. B's share = (27/86) × 98000 is a trap if months are miscalculated. Correct share = (27/84) × 98000 = Rs. 31,500. Trap option 42,000 results from taking B's investment for a full 12 months.",
+    "hook": "Master partnership profit ratios for SSC CGL Tier-1!"
   }
 ]

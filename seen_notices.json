@@ -4539,5 +4539,36 @@
     "title": "KVS ने कक्षा 1 से 10 तक के छात्रों के लिए नागरिक व्यवहार और स्वच्छता कार्यक्रम तथा एकीकृत पाठ्यक्रम शुरू किया।",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-19T11:01:25.623829"
+  },
+  "0a16b0df6b305124869d5c124fab3a5673efabbf23a2aa23a56b46be6a98a16c": {
+    "portal": "OSSSC",
+    "title": "Notification No. IIE-111/2026-3910/OSSSC dated - 19.12.2026----- Publication of Provisional Additional List of candidates for Document Verification for the post of Nursing Officer-2026.",
+    "article_id": "8588a6e5-b3e4-4328-9a88-72f36bba47aa",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-19T17:19:55.244606"
+  },
+  "3a9207be834775c108a6b2a609a401c71208bb8b1c6c5e3d5ff926cee0f05fed": {
+    "portal": "RRB",
+    "title": "RRB Secunderabad",
+    "status": "FAILED_INTEGRITY_REJECTED_INSUFFICIENT_YIELD_SCORE (60/100 < 80 -> Score: 60/100 -> Milestone Keyword (+25: schedule), Active Year Anchor (+20: 2026/2025), Nodal Authority (+15))",
+    "processed_at": "2026-12-19T17:23:30.843780"
+  },
+  "0d5eb3446df340af14ec45e8f4c947f0b86befbacbb7107baaff6fb8295ed2eb": {
+    "portal": "UPSC",
+    "title": "Rectt Test : 80 Posts of Assistant Provident Fund Commissioner (APFC) in EPFO",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-19T17:24:11.208205"
+  },
+  "3218301fd66470fd9ea07ffa975910d0e21cd5511d4043f2ddfb1e4ce9b09ead": {
+    "portal": "NTA",
+    "title": "National Testing Agency - NEET UG - nta.gov.in",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-19T17:24:56.064683"
+  },
+  "db2c0cf5c0eb8550e844bad72f3e5ea136e88fdaf8cbe11968b8342e96e153dc": {
+    "portal": "LIC",
+    "title": "Life Insurance Corporation of India",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-19T17:28:57.501205"
   }
 }

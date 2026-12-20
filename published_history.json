@@ -1598,5 +1598,21 @@
     "correct_option_index": 0,
     "explanation": "Ratio of capitals: A=(50000×12), B=(75000×9), C=(125000×7) = 60:67.5:87.5 = 24:27:35. B's share = (27/86) × 98000 is a trap if months are miscalculated. Correct share = (27/84) × 98000 = Rs. 31,500. Trap option 42,000 results from taking B's investment for a full 12 months.",
     "hook": "Master partnership profit ratios for SSC CGL Tier-1!"
+  },
+  {
+    "date": "2026-12-20",
+    "exam": "OSSSC Nursing Officer",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "medical_surgical_nursing_hypocalcemia_trousseau_sign",
+    "question": "Following a thyroidectomy, a patient develops carpopedal spasm when a Nursing Officer inflates a blood pressure cuff on the upper arm. Which sign and condition does this indicate?",
+    "options": [
+      "Trousseau's sign — Hypocalcemia",
+      "Chvostek's sign — Hypocalcemia",
+      "Trousseau's sign — Hypercalcemia",
+      "Chvostek's sign — Hypokalemia"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Right because Trousseau's sign (carpopedal spasm via BP cuff inflation) indicates hypocalcemia post-thyroidectomy. Chvostek's sign is facial twitching caused by tapping the facial nerve.",
+    "hook": "Master post-thyroidectomy clinical signs!"
   }
 ]

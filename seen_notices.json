@@ -4664,5 +4664,30 @@
     "title": "OnlinePaymentHome",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-21T13:15:42.911577"
+  },
+  "b23f733edd3b76fbfc8c0806f34f4fde8e9efbdffc2df1cb6c69a3f7adedf274": {
+    "portal": "UPSC",
+    "title": "Union Public Service Commission (UPSC)",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-21T21:22:17.151975"
+  },
+  "dc5e7d5b0b648259e9c362e28b991afafb70ce14ac2c3e4a99b30781bc591c2f": {
+    "portal": "NTA",
+    "title": "Sign In | My NTA Profile",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-21T21:23:38.304052"
+  },
+  "7b9089ac7bbd3d856fa7ca6cc157114fe85efbaff7251e4b16e6b62e295bd4f7": {
+    "portal": "ISRO",
+    "title": "Selection Panel for the post of Scientist/ Engineer- 'SC' (Industrial Engineering)  against Advertisement No. URSC:01:2026 dated 21.03.2026 Read More",
+    "article_id": "2f081b46-3a11-4627-9337-7453e46ee1ef",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-21T21:28:29.289332"
+  },
+  "fff219e7e5ebe0dbd45f54a4d09e4c362030ecf63dcfc2964b91b38de4b75744": {
+    "portal": "KVS",
+    "title": "KVS ने कक्षा 1 से 10 तक के लिए नागरिक व्यवहार और स्वच्छता कार्यक्रम शुरू किया, विवरण पढ़ें",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-21T21:31:24.602082"
   }
 }

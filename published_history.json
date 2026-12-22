@@ -1614,5 +1614,21 @@
     "correct_option_index": 0,
     "explanation": "Right because Trousseau's sign (carpopedal spasm via BP cuff inflation) indicates hypocalcemia post-thyroidectomy. Chvostek's sign is facial twitching caused by tapping the facial nerve.",
     "hook": "Master post-thyroidectomy clinical signs!"
+  },
+  {
+    "date": "2026-12-22",
+    "exam": "OPSC ASO",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "indian_polity_parliamentary_committees_estimates",
+    "question": "Which of the following Parliamentary Committees of the Indian Parliament consists exclusively of members from the Lok Sabha, with no representation from the Rajya Sabha?",
+    "options": [
+      "Committee on Public Undertakings",
+      "Estimates Committee",
+      "Public Accounts Committee",
+      "Departmental Standing Committee on Finance"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Right because the Estimates Committee has 30 members exclusively from Lok Sabha. PAC includes Rajya Sabha members, making it a trap.",
+    "hook": "Test your grasp on Indian Parliamentary Committees!"
   }
 ]

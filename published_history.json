@@ -1630,5 +1630,21 @@
     "correct_option_index": 1,
     "explanation": "Right because the Estimates Committee has 30 members exclusively from Lok Sabha. PAC includes Rajya Sabha members, making it a trap.",
     "hook": "Test your grasp on Indian Parliamentary Committees!"
+  },
+  {
+    "date": "2026-12-23",
+    "exam": "Railway RRB NTPC",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "quantitative_aptitude_boats_and_streams",
+    "question": "A man can row downstream at 26 km/h and upstream at 18 km/h. What is the speed of the stream?",
+    "options": [
+      "4 km/h",
+      "8 km/h",
+      "22 km/h",
+      "2 km/h"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Speed of stream = (Downstream - Upstream) / 2 = (26 - 18) / 2 = 4 km/h. The trap 8 km/h is wrong as it is the difference, not divided by two.",
+    "hook": "Master train & stream speeds for RRB NTPC!"
   }
 ]

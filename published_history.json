@@ -1646,5 +1646,21 @@
     "correct_option_index": 0,
     "explanation": "Speed of stream = (Downstream - Upstream) / 2 = (26 - 18) / 2 = 4 km/h. The trap 8 km/h is wrong as it is the difference, not divided by two.",
     "hook": "Master train & stream speeds for RRB NTPC!"
+  },
+  {
+    "date": "2026-12-24",
+    "exam": "OSSSC RI / AMIN",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "odisha_land_revenue_terminology_sabik_plot",
+    "question": "In the land records and settlement terminology of Odisha, what does the term 'Sabik Plot' specifically refer to?",
+    "options": [
+      "The newly revised settlement plot number",
+      "The old or original settlement plot number prior to revision",
+      "The disputed boundary land between two revenue villages",
+      "The communal grazing land assigned to village gram panchayats"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Sabik means former/old plot number used in past surveys. Trap option A describes 'Hal Plot', the current revised record.",
+    "hook": "Master Odisha Land Revenue Terminology for RI / AMIN!"
   }
 ]

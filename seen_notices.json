@@ -4902,5 +4902,30 @@
     "title": "Rectt Test : 01 Post of Superintendent (Legal), Ministry of Law and Justice",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-26T11:46:47.114103"
+  },
+  "d27414117b152f32bc357e8fe4fad62382867db9f78d7add4c1e4e61cff8fc26": {
+    "portal": "RRB",
+    "title": "RRB",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-26T17:54:46.701651"
+  },
+  "f74100e7bd357a54c00c8559114d6a2e290647b30b6e2861f3583ae349782537": {
+    "portal": "UPSC",
+    "title": "Rectt Test : 05 Posts of Assistant Public Prosecutor, Government of Puducherry",
+    "article_id": "eceb73bd-a4bd-4cf3-b2e7-eb9e0ccc80aa",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-26T17:55:21.955715"
+  },
+  "b075e88f625c22b32c98494348ff128baf6fd16ff795bd8261eb86a8ecd5af3e": {
+    "portal": "OMC",
+    "title": "Home | OMC Limited",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-26T17:56:34.793703"
+  },
+  "da3bc8bbbdc8bd172aba840b9f4b967ea6714dcc5d299537647b2e9262db63ad": {
+    "portal": "DRDO",
+    "title": "HOME | Defence Research and Development Organisation - DRDO",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-26T18:01:40.151618"
   }
 }

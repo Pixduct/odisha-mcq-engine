@@ -1694,5 +1694,21 @@
     "correct_option_index": 2,
     "explanation": "Right because 'AS Learning' emphasizes student self-regulation and metacognition. Trap option 'FOR Learning' refers to teacher-driven formative checks to modify teaching.",
     "hook": "Master the fine line between assessment types in OTET Pedagogy!"
+  },
+  {
+    "date": "2026-12-27",
+    "exam": "Odisha Police SI",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "crpc_section2c_cognizable_offence_definition",
+    "question": "Under Section 2(c) of the Code of Criminal Procedure, 1973 (CrPC), how is a 'Cognizable Offence' officially defined?",
+    "options": [
+      "An offence in which a police officer may arrest the accused without a warrant",
+      "An offence in which a police officer cannot arrest without a warrant issued by a Magistrate",
+      "An offence that is strictly non-bailable and punishable only by life imprisonment",
+      "An offence where a police officer requires prior permission from a Court to commence investigation"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Right because Sec 2(c) CrPC defines cognizable offences as those where police may arrest without a warrant. Trap option is wrong as bailability is defined separately under Sec 2(a).",
+    "hook": "Master key CrPC legal definitions for Odisha Police SI!"
   }
 ]

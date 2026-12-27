@@ -4940,5 +4940,41 @@
     "title": "My NTA Profile",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-27T11:55:37.689855"
+  },
+  "360f663493c2c17a66d0e2e132bc3486f70f56f2028ac02df1fa7dd3185a6f3d": {
+    "portal": "UPSC",
+    "title": "Rectt Test : 18 Posts of Company Prosecutor, Ministry of Corporate Affairs",
+    "status": "FAILED_INTEGRITY_REJECTED_LACKING_OFFICIAL_EXAM_KEYWORDS",
+    "processed_at": "2026-12-27T18:17:57.403838"
+  },
+  "90f52f3777c93e33047be14e6e57b0347354953e7dd607692544f6c50a0c69b7": {
+    "portal": "SCERT Odisha",
+    "title": "N-TET – State Council of Educational Research and Trainin…",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-27T18:19:34.477646"
+  },
+  "e1cec7d688779797a06bd7c6fb52c6cfbc6e1a55eb9ac81cb43caf97e252c8cd": {
+    "portal": "NABARD",
+    "title": "NABARD RIDF Portal",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-27T18:21:25.755605"
+  },
+  "34381abe655367f7a7875717fdb9eb826c88e25d39170ddb5c39631993218b56": {
+    "portal": "DRDO",
+    "title": "Defence Research and Development Organisation (DRDO)",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-27T18:23:56.459624"
+  },
+  "b1757e9e4dac81770411a28b7873bcfa61b5ad0d8667d5324f21b3edd231b664": {
+    "portal": "AAI",
+    "title": "SAP NetWeaver Portal - AAI",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-27T18:26:18.839783"
+  },
+  "958063140fae364cafb612b0a521753604bd4c8c547567dd5f2ca11b3024db17": {
+    "portal": "District Courts Odisha",
+    "title": "Home | e-District Delhi",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-27T18:27:59.509943"
   }
 }

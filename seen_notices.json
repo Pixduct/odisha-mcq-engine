@@ -5016,5 +5016,29 @@
     "article_id": "00646d9b-dec0-4643-bd79-a2e50d5ca7fe",
     "status": "PUBLISHED",
     "processed_at": "2026-12-28T23:12:19.903395"
+  },
+  "7684b616a8f2c5b909c9659e47f8e3ba0951d274cfc952fdaba9b955e60368c3": {
+    "portal": "UPSC",
+    "title": "UPSC",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-29T13:39:35.775014"
+  },
+  "d06717a9bbdb01dab87a517235a56eafc760fd876a4089f535d2e346a6764bc6": {
+    "portal": "NABARD",
+    "title": "National Bank for Agriculture and Rural Development (NABARD)",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-29T13:42:45.997018"
+  },
+  "c1506257e268d84461c8723f41b58f4ed25227f1dade6d20b7b84cd29e313f75": {
+    "portal": "NIELIT",
+    "title": "NIELIT - National Institute of Electronics & Information Technology",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-29T13:48:47.944369"
+  },
+  "17f14f0a78b45d972cc85e2eb6196cb44daf67167e32c5bbd578fd182825474f": {
+    "portal": "CSIR",
+    "title": "जूट बैग, कॉफी मग, नोट पैड, कॉफी शेकर, बड़े आकार का तौलिया, हैंड टॉवल और हैंड वॉश के लिए टेंडर [अंतिम तिथि: 19/01/2027]",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-29T13:49:22.220934"
   }
 }

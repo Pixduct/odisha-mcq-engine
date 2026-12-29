@@ -1726,5 +1726,21 @@
     "correct_option_index": 1,
     "explanation": "Right because Berhampur is the official HQ of the Southern Division. Koraput is wrong as it is merely a constituent district, while Sambalpur heads the Northern Division.",
     "hook": "Master Odisha's administrative divisions for OSSSC RI / AMIN!"
+  },
+  {
+    "date": "2026-12-29",
+    "exam": "OSSC CGL",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "odisha_revenue_administration_central_division_hq",
+    "question": "Odisha is divided into three Revenue Divisions for administrative efficiency. Where is the headquarters of the Central Revenue Division located?",
+    "options": [
+      "Cuttack",
+      "Bhubaneswar",
+      "Berhampur",
+      "Sambalpur"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Right because the Central Revenue Division is headquartered in Cuttack. Bhubaneswar is a common trap since it is the state capital, but it is not the division's HQ.",
+    "hook": "Know your state administration? Where does the Central Revenue Division operate from?"
   }
 ]

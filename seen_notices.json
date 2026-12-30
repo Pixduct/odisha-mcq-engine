@@ -5078,5 +5078,37 @@
     "article_id": "a332774e-5807-4d48-adbe-5532ebdbe4bc",
     "status": "PUBLISHED",
     "processed_at": "2026-12-30T13:05:41.980897"
+  },
+  "12b9e13fe5c54236661a9418a36c8c80eb643aa2511d646dbb8fa5936f3840ae": {
+    "portal": "OSSSC",
+    "title": "ADVERTISEMENT NO. IIE-148/2026-4048/OSSSC Dated - 30.12.2026 ----- Invitation of online applications for Combined Recruitment Examination (CRE)- 2026 for the posts of Junior Assistant (JA) & Junior Assistant (Welfare).",
+    "article_id": "22a60546-c78e-4563-862b-2d1f6a1d4207",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-30T19:58:05.585922"
+  },
+  "cb212208b3dc9f655eb26ab72e9b17d1ac5405c00bb5fad9f6a96280b40bfdc8": {
+    "portal": "OAVS",
+    "title": "Odisha",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-30T20:01:43.496194"
+  },
+  "806482850c1bf07d8e1de8c376762e907b69e401851b774d46bf7253cbfd42ab": {
+    "portal": "NTA",
+    "title": "My NTA Profile",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-30T20:03:43.899793"
+  },
+  "3a5aa27ae5d5f776ec5aea914208fcdf9807fa2c1db6e8c24ae96319f4835081": {
+    "portal": "OHPC",
+    "title": "Size: 215.92 KB,\r\n                                                                Format: PDF,\r\n                                                                Language: English",
+    "article_id": "4cef1cbc-32e7-444d-aa49-74f26842e9f7",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-30T20:05:28.405488"
+  },
+  "dd42a933d7d7bde7dde8999302bb335e42062665cad52460c8cdb44bb551f60e": {
+    "portal": "SCERT Odisha",
+    "title": "Registration for N-TET 2026 - scert.nagaland.gov.in",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-30T20:07:41.571507"
   }
 }

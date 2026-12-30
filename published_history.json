@@ -1742,5 +1742,21 @@
     "correct_option_index": 0,
     "explanation": "Right because the Central Revenue Division is headquartered in Cuttack. Bhubaneswar is a common trap since it is the state capital, but it is not the division's HQ.",
     "hook": "Know your state administration? Where does the Central Revenue Division operate from?"
+  },
+  {
+    "date": "2026-12-30",
+    "exam": "BSE Odisha OTET / OSSTET",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "piaget_cognitive_development_concrete_operational",
+    "question": "A 9-year-old student understands that pouring water from a tall, thin glass into a short, wide bowl does not change the total amount of water. According to Jean Piaget, which cognitive ability has the student acquired?",
+    "options": [
+      "Conservation",
+      "Object Permanence",
+      "Hypothetical-Deductive Reasoning",
+      "Symbolic Thought"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Conservation is mastered in the concrete operational stage (7-11 yrs). Object permanence is a sensorimotor achievement, making it a common distractor.",
+    "hook": "Can you decode Piaget's developmental milestones?"
   }
 ]

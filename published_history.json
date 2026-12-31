@@ -1758,5 +1758,21 @@
     "correct_option_index": 0,
     "explanation": "Conservation is mastered in the concrete operational stage (7-11 yrs). Object permanence is a sensorimotor achievement, making it a common distractor.",
     "hook": "Can you decode Piaget's developmental milestones?"
+  },
+  {
+    "date": "2026-12-31",
+    "exam": "SSC CGL",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "polity_44th_amendment_right_to_property",
+    "question": "Which Constitutional Amendment Act deleted the 'Right to Property' from the list of Fundamental Rights and made it a legal right under Article 300A?",
+    "options": [
+      "42nd Amendment Act, 1976",
+      "44th Amendment Act, 1978",
+      "52nd Amendment Act, 1985",
+      "86th Amendment Act, 2002"
+    ],
+    "correct_option_index": 1,
+    "explanation": "44th Amendment Act (1978) moved property right to Art 300A as a legal right. 42nd Amendment (1976) added 'Socialist' & Fundamental Duties, not property deletion.",
+    "hook": "Master crucial Indian Polity amendments for SSC CGL!"
   }
 ]

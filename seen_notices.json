@@ -5143,5 +5143,25 @@
     "title": "Airports Authority of India",
     "status": "REJECTED_BY_AI",
     "processed_at": "2026-12-31T13:23:00.629509"
+  },
+  "efddb1491e5fd07807478d0d1f9de25afb8ba861435402bcd3cdba8a66dcd017": {
+    "portal": "OSSSC",
+    "title": "Corrigendum No. IIE-99/2026/4068/OSSSC dated - 31.12.2026 ----- Recruitment for the post of Medical Laboratory Technician- 2026.",
+    "article_id": "566c7c04-95cb-4cd1-b50e-4719a6c42005",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-31T20:16:39.030372"
+  },
+  "5113a1cbb5695c9dfda65b650b630fe0bd3e2309baecc4b27cc7d07ec41ff91b": {
+    "portal": "ISRO",
+    "title": "Selection Panel for the post of Scientist/ Engineer- 'SC' (Industrial Engineering)\r\n                                    against Advertisement No. URSC:01:2026 dated 21.03.2026 Read More",
+    "article_id": "17f3827b-6024-4fbe-a08e-7681c3c645d9",
+    "status": "PUBLISHED",
+    "processed_at": "2026-12-31T20:24:36.979192"
+  },
+  "0b5dedd1b202f91bab6f8d4666dadf0db6f62d59c8bd070094856c8ef4428380": {
+    "portal": "EPFO",
+    "title": "UMANG",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2026-12-31T20:25:50.384573"
   }
 }

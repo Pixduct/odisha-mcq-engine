@@ -1774,5 +1774,21 @@
     "correct_option_index": 1,
     "explanation": "44th Amendment Act (1978) moved property right to Art 300A as a legal right. 42nd Amendment (1976) added 'Socialist' & Fundamental Duties, not property deletion.",
     "hook": "Master crucial Indian Polity amendments for SSC CGL!"
+  },
+  {
+    "date": "2027-01-01",
+    "exam": "OSSSC Nursing Officer",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "community_health_immunization_cold_chain_temperature",
+    "question": "During a routine vaccine cold chain audit at a Community Health Center (CHC), a Nursing Officer notices that the Oral Polio Vaccine (OPV) must be stored strictly within which temperature range to maintain potency?",
+    "options": [
+      "-15°C to -25°C",
+      "+2°C to +8°C",
+      "+8°C to +15°C",
+      "Room temperature (25°C)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "OPV is a freeze-stable vaccine stored at -15°C to -25°C. (+2°C to +8°C is the trap for vaccines like BCG and DPT which are freeze-sensitive and damaged by freezing).",
+    "hook": "Master your cold chain protocols!"
   }
 ]

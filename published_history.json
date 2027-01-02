@@ -1790,5 +1790,21 @@
     "correct_option_index": 0,
     "explanation": "OPV is a freeze-stable vaccine stored at -15°C to -25°C. (+2°C to +8°C is the trap for vaccines like BCG and DPT which are freeze-sensitive and damaged by freezing).",
     "hook": "Master your cold chain protocols!"
+  },
+  {
+    "date": "2027-01-02",
+    "exam": "OPSC ASO",
+    "content_stage": "EXAM_SPECIFIC",
+    "topic": "english_grammar_correlative_conjunctions",
+    "question": "Which of the following conjunctions correctly completes the sentence: 'Hardly had the chief guest stepped onto the dais ______ the fire alarm began to ring'?",
+    "options": [
+      "than",
+      "when",
+      "then",
+      "that"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Right because 'Hardly' and 'Scarcely' strictly pair with 'when'. Trap option 'than' is wrong because 'than' is paired with 'No sooner', a frequent candidate confusion.",
+    "hook": "Master correlative conjunction traps for OPSC ASO English!"
   }
 ]

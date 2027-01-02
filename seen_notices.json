@@ -5208,5 +5208,35 @@
     "article_id": "0be841a3-e225-4459-86a1-3c0691206e2f",
     "status": "PUBLISHED",
     "processed_at": "2027-01-01T20:42:30.128097"
+  },
+  "64f100bce886fff83dd776906a1a352f4e62d85b0353efc0f02dcce4f508f920": {
+    "portal": "SSB Odisha",
+    "title": "Notice Regarding Date of various Examinations conducted by SSBin CBT mode. New",
+    "status": "FAILED_INTEGRITY_REJECTED_LACKING_OFFICIAL_EXAM_KEYWORDS",
+    "processed_at": "2027-01-02T12:20:49.332876"
+  },
+  "64d41880ef37113187b6f40deff72394bd4457ed8f9700fc2c257ca03ba27dc7": {
+    "portal": "OHPC",
+    "title": "Size: 344.75 KB,\r\n                                                                Format: PDF,\r\n                                                                Language: English",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2027-01-02T12:23:10.405486"
+  },
+  "78f97c934cfa46022a655321384a950451f6685938ed6daeac2b050d9d03165e": {
+    "portal": "DRDO",
+    "title": "Defence Research and Development Organisation (DRD…",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2027-01-02T12:26:57.151478"
+  },
+  "34d312e54368c25be8c8e56afaa0ff33cb49c72e08462adb6cd5691850af852c": {
+    "portal": "ISRO",
+    "title": "Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A\r\n                                    against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on\r\n                                    31 st December 2026 (Thursday). Read More",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2027-01-02T12:27:35.650379"
+  },
+  "938f524424e0bdccf9d8e09508b45ab04473068afaaa60ee5710ee56e0e7f473": {
+    "portal": "NIELIT",
+    "title": "MainPage | NIELIT",
+    "status": "REJECTED_BY_AI",
+    "processed_at": "2027-01-02T12:31:27.648278"
   }
 }
